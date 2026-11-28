@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Drone crop spraying in Southeast Ohio at $15 per acre plus a $300 flat travel fee. Get an estimate or ask about a free water-only spray demo.">
+<meta name="theme-color" content="#fef9e6">
+<title>Precision Drone Ag | Drone Crop Spraying in Southeast Ohio</title>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/quote.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home"><span class="brand-mark"><img src="assets/precision-drone-ag.jpg" alt=""></span><span>Precision<br>Drone Ag</span></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-secondary" href="#locations">Service area</a>
+      <a class="nav-secondary" href="#technology">Technology</a>
+      <a class="button button-dark" href="#estimate">Get a Spray Estimate</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <img class="hero-image" src="assets/field-demo.webp" alt="Illustration of an agricultural drone flying over crop rows in rolling farmland" fetchpriority="high">
+    <div class="wrap hero-content">
+      <p class="eyebrow"><span></span> Serving Southeast Ohio</p>
+      <h1 id="hero-title">Drone spraying for your crops.</h1>
+      <p class="hero-description"><strong>$15 per acre + $300 flat travel fee.</strong> Farm in our service area? Ask us about a free water-only spray demo.</p>
+      <div class="hero-actions">
+        <a class="button button-gold" href="#estimate">Get a Spray Estimate</a>
+        <a class="hero-link" href="#contact">Request a Quote</a>
+      </div>
+    </div>
+    <span class="image-note">Illustrative imagery</span>
+  </section>
+  <section class="service" id="locations" aria-labelledby="locations-title">
+    <div class="wrap">
+      <div class="service-grid">
+        <div>
+          <p class="eyebrow"><span></span> Where we serve</p>
+          <h2 id="locations-title">Southeast Ohio</h2>
+        </div>
+        <div class="service-detail">
+          <p>We provide drone crop spraying for farmers in Southeast Ohio. Share your farm’s county or ZIP code when you request a quote so we can confirm coverage.</p>
+        </div>
+      </div>
+      <div class="estimate" id="estimate">
+        <div>
+          <h3>Get a Spray Estimate</h3>
+          <p>Enter the acreage you want sprayed. We’ll add the flat travel fee and show you the total.</p>
+          <label for="estimate-acres">Acres to spray</label>
+          <input id="estimate-acres" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="e.g. 100" aria-describedby="estimate-guidance">
+          <p id="estimate-guidance" class="form-note">Use a positive acreage with up to two decimal places.</p>
+        </div>
+        <div class="estimate-summary">
+          <dl>
+            <div><dt>Spraying at $15 per acre</dt><dd id="spray-cost">—</dd></div>
+            <div><dt>Flat travel fee</dt><dd>$300.00</dd></div>
+            <div class="estimate-total"><dt>Estimated total</dt><dd id="estimate-total" aria-live="polite">—</dd></div>
+          </dl>
+          <p class="form-note">We’ll confirm coverage and final pricing when you request a quote.</p>
+          <a class="text-link" href="#contact">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="tech" id="technology" aria-labelledby="technology-title">
+    <div class="wrap">
+      <p class="eyebrow"><span></span> The technology</p>
+      <h2 id="technology-title">From flight plan to field demo.</h2>
+      <p class="section-intro">See how drone spraying works and what to expect from a field demonstration.</p>
+      <div class="tech-grid">
+        <article>
+          <div class="item-mark" aria-hidden="true"></div>
+          <h3>Application drones</h3>
+          <p>Agricultural spray drones carry a liquid tank and spray system, allowing them to apply liquid from the air.</p>
+        </article>
+        <article>
+          <div class="item-mark" aria-hidden="true"></div>
+          <h3>Flight planning</h3>
+          <p>Field boundaries and flight paths help define where the drone needs to fly as it makes passes across a field.</p>
+        </article>
+        <article>
+          <div class="item-mark" aria-hidden="true"></div>
+          <h3>Free water-only demos</h3>
+          <p>If you farm in our service area, ask for a free water-only spray demo. You can watch the drone make field passes and see its spray pattern using plain water.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow"><span></span> Contact</p>
+        <h2 id="contact-title">Request a Quote</h2>
+        <p>Tell us where you farm and what you need sprayed. You can also ask for a free water-only demo if you’re in our service area.</p>
+      </div>
+      <form id="quote-form" aria-describedby="quote-note">
+        <p id="quote-estimate" class="quote-estimate" hidden></p>
+        <div class="field-pair">
+          <label>Full name <input name="name" autocomplete="name" required maxlength="120"></label>
+          <label>Email <input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+        </div>
+        <label>Farm county or ZIP code <input name="location" required maxlength="120"></label>
+        <label>What are you looking for? <span class="optional">(optional)</span>
+          <textarea name="details" rows="3" maxlength="2000" placeholder="Tell us a little about your operation."></textarea>
+        </label>
+        <label class="check"><input type="checkbox" name="demo"> I’m interested in a free water-only demo.</label>
+        <p id="quote-note" class="form-note">Preview mode. You can prepare a quote draft for download.</p>
+        <button class="button button-gold" type="submit" id="quote-button">Download Quote Draft</button>
+        <p id="quote-result" class="form-note result" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-inner">
+    <a href="#home"><img class="footer-logo" src="assets/precision-drone-ag.jpg" alt="Precision Drone Ag" width="64" height="59"></a>
+    <p>Southeast Ohio</p>
+    <a class="text-link" href="#home">Back to top</a>
+  </div>
+</footer>
+</body>
+</html>
